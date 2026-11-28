@@ -1,0 +1,65 @@
+/* Premier Hospital & ICU intro & shared icon-only loading states. */
+.premier-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 2147482000;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 45%, #efede5 0%, #ceccc0 58%, #b6b4a8 100%);
+  overscroll-behavior: contain;
+}
+.premier-intro__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+  opacity: 0;
+  pointer-events: none;
+}
+@media (max-aspect-ratio: 3/4), (min-aspect-ratio: 5/4) {
+  .premier-intro__video { object-fit: cover; }
+}
+.premier-intro__video.is-playing { opacity: 1; }
+.premier-intro__video::-webkit-media-controls { display: none !important; }
+.premier-loader {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: #f7f9fc;
+  pointer-events: none;
+}
+.premier-loader[hidden] { display: none !important; }
+.premier-loader__mark {
+  display: block;
+  width: 88px;
+  height: 88px;
+  background: var(--premier-mark, url('./premier-loader.png')) center / contain no-repeat;
+  transform-origin: 50% 60%;
+  animation: premier-squish 1.1s ease-in-out infinite;
+}
+.premier-loading-host { position: relative; }
+.premier-loading-host > .premier-loader { border-radius: inherit; }
+.premier-loading-host > .premier-loader .premier-loader__mark { width: 54px; height: 54px; }
+#root .skip-link:not(:focus-visible) {
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 0;
+  top: -1000px;
+}
+#root .skip-link:focus-visible { top: 15px; }
+@media (prefers-reduced-motion: reduce) {
+  .premier-intro { display: none !important; }
+  .premier-loader__mark { animation: none; }
+}
+@media print { .premier-intro, .premier-loader { display: none !important; } }

@@ -1,0 +1,23 @@
+/* Premier Hospital & ICU silent cinematic walkthrough film. */
+.premier-cinematic { border-top: 1px solid var(--line, #d4deea); }
+.premier-cinematic__inner { max-width: 1120px; margin-inline: auto; min-width: 0; }
+.premier-cinematic__heading { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
+.premier-cinematic__heading > div { min-width: 0; }
+.premier-cinematic__heading h2 { font-size: clamp(1.6rem, 3vw, 2.65rem); line-height: 1.3; margin: 8px 0 0; color: var(--ink, #0b2e59); letter-spacing: -0.025em; }
+.premier-cinematic__heading p { max-width: 390px; margin: 0; font-size: 1rem; line-height: 1.75; color: var(--muted, #4b5e77); }
+.premier-cinematic__eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--blue-mid, #10458c); }
+html[lang="gu"] .premier-cinematic__eyebrow { letter-spacing: .025em; }
+.premier-cinematic__figure { margin: 0; }
+.premier-cinematic__frame { position: relative; isolation: isolate; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 20px; background: #0b284d; box-shadow: 0 22px 48px rgba(11, 46, 89, 0.14); border: 1px solid var(--line, #d4deea); }
+.premier-cinematic__video { display: block; width: 100%; height: 100%; object-fit: cover; background: #0b284d; pointer-events: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.premier-cinematic__frame { -webkit-touch-callout: none; }
+.premier-cinematic__video::-webkit-media-controls { display: none !important; }
+.premier-cinematic__video::-webkit-media-controls-enclosure { display: none !important; }
+.premier-cinematic__video::-webkit-media-controls-panel { display: none !important; }
+.premier-cinematic__video::-webkit-media-controls-start-playback-button { display: none !important; }
+@media (max-width: 700px) {
+  .premier-cinematic__heading { display: block; margin-bottom: 18px; }
+  .premier-cinematic__heading p { max-width: none; margin-top: 12px; }
+  .premier-cinematic__frame { border-radius: 14px; }
+}
+@media print { .premier-cinematic { display: none !important; } }

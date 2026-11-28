@@ -1,0 +1,16 @@
+PREMIER HOSPITAL & ICU, RAJKOT — STATIC DEPLOYMENT
+
+Upload this folder to Netlify as a static site, or connect it to a Git repository and use the included netlify.toml.
+No build command is required.
+Publish directory: .
+
+INCLUDED ASSETS
+- index.html — Main application shell, theme styles, embedded fonts & critical first-paint mark
+- assets/hospital-app.js — Compiled Premier Hospital & ICU web application (bilingual EN/GU, 3D emblem, interactive directory, checklist, QR location card, printable handout)
+- assets/intro/ — Startup logo reveal videos (desktop 16:9 & mobile 9:16), premier-loader.png, premier-intro.css & premier-intro.js
+- assets/cinematic/ — Cropped 16:9 silent hospital walkthrough film, poster image, premier-cinematic.css & premier-cinematic.js
+- assets/premier/ — Hospital building exterior, doctor portraits & interior gallery images
+
+PREVIEW LOCALLY
+Serve this directory with a static HTTP server (for example: npx serve . or python -m http.server). Opening index.html directly via file:// is not recommended for ES module scripts.
+For repeat intro testing, append ?intro=preview to the URL; append ?intro=off to skip the intro.
